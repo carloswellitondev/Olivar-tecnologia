@@ -1,23 +1,14 @@
-/**
- * OLIVAR Tecnologia — Script principal
- * =========================================================
- * Configure abaixo os canais oficiais da empresa antes de publicar.
- */
 const OLIVAR_CONFIG = {
-  // Substitua pelo número oficial no formato DDI + DDD + Número (apenas dígitos).
-  // Exemplo real: "5511999999999"
-  whatsappNumber: "5500000000000",
-  whatsappPlaceholder: "5500000000000",
+  whatsappNumber: WHATSAPPNUMBER || "5500000000000",
+  whatsappPlaceholder: WHATSAPPPLACEHOLDER || "5500000000000",
   whatsappDefaultMessage:
     "Olá, equipe da OLIVAR Tecnologia! Gostaria de conversar sobre uma solução digital para minha empresa.",
 
-  // Substitua pelo e-mail comercial oficial da empresa.
-  businessEmail: "contato@exemplo-olivar.com.br",
+  businessEmail: EMAIL,
 
-  // Substitua pelas URLs oficiais das redes sociais quando estiverem disponíveis.
   socialLinks: {
-    linkedin: "",
-    instagram: "",
+    linkedin: LINKEDIN,
+    instagram: INSTAGRAM,
   },
 };
 
