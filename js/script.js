@@ -1,14 +1,14 @@
 const OLIVAR_CONFIG = {
-  whatsappNumber: WHATSAPPNUMBER || "5500000000000",
-  whatsappPlaceholder: WHATSAPPPLACEHOLDER || "5500000000000",
+  whatsappNumber: "5567991817651",
+  whatsappPlaceholder: "5567991817651",
   whatsappDefaultMessage:
     "Olá, equipe da OLIVAR Tecnologia! Gostaria de conversar sobre uma solução digital para minha empresa.",
 
-  businessEmail: EMAIL,
+  businessEmail: "carloswelliton7@gmail.com",
 
   socialLinks: {
-    linkedin: LINKEDIN,
-    instagram: INSTAGRAM,
+    linkedin: "https://www.linkedin.com/in/carlos-welliton-dev/",
+    instagram: "https://www.instagram.com/icarlosoliveira/",
   },
 };
 
