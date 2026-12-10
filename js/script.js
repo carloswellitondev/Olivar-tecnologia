@@ -1,6 +1,5 @@
 const OLIVAR_CONFIG = {
-  whatsappNumber: "5567991817651",
-  whatsappPlaceholder: "5567991817651",
+  whatsappNumber: "+5567991817651",
   whatsappDefaultMessage:
     "Olá, equipe da OLIVAR Tecnologia! Gostaria de conversar sobre uma solução digital para minha empresa.",
 
@@ -16,6 +15,7 @@ const OLIVAR_CONFIG = {
   "use strict";
 
   const DESKTOP_BREAKPOINT = "(min-width: 60rem)";
+  const DEFAULT_WHATSAPP_PLACEHOLDER = "+5567991817651";
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   /* =========================================================
@@ -46,7 +46,7 @@ const OLIVAR_CONFIG = {
 
   function isWhatsAppPlaceholder() {
     const digits = OLIVAR_CONFIG.whatsappNumber.replace(/\D/g, "");
-    return !digits || digits === OLIVAR_CONFIG.whatsappPlaceholder;
+    return !digits || digits === DEFAULT_WHATSAPP_PLACEHOLDER;
   }
 
   /* =========================================================
