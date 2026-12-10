@@ -67,19 +67,10 @@ Este repositório abriga a **página institucional oficial da OLIVAR Tecnologia*
 
 Se sua empresa precisa tirar um projeto digital do papel, modernizar processos ou construir um sistema sob medida, entre em contato:
 
-- **Página oficial:** `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO` *(configure após ativar o GitHub Pages)*
-- **WhatsApp:** `Clique aqui para conversar` *(configure seu número oficial)*
-- **E-mail comercial:** `contato@exemplo-olivar.com.br` *(substitua pelo seu e-mail oficial)*
-- **LinkedIn:** `https://www.linkedin.com/in/SEU-PERFIL` *(opcional)*
-- **Instagram:** `https://www.instagram.com/SEU-PERFIL` *(opcional)*
+- **Página oficial:** `https://carloswellitondev.github.io/Olivar-tecnologia/`
+- **WhatsApp:** `Clique aqui para conversar`
+- **E-mail comercial:** `carloswelliton7@gmail.com` 
+- **LinkedIn:** `https://www.linkedin.com/in/carlos-welliton-dev/`
+- **Instagram:** `https://www.instagram.com/icarlosoliveira/` 
 
 ---
-
-<details>
-<summary>Informações rápidas de publicação e personalização (para o proprietário do repositório)</summary>
-
-1. Atualize os links e o número de WhatsApp no objeto `OLIVAR_CONFIG` em `js/script.js`.
-2. Atualize os links de contato nesta seção do `README.md` com seus endereços reais.
-3. Publique gratuitamente ativando o **GitHub Pages** em `Settings > Pages` apontando para a branch `main` (`/ root`).
-
-</details>
