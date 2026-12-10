@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <title>Soluções em Nuvem</title>
+  <path d="M9.5 23 H23 A5 5 0 0 0 23.8 13.1 A7 7 0 0 0 10.3 11.4 A4.8 4.8 0 0 0 9.5 23 Z" stroke="#243D32" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M16 16 V27 M11 23 V26 M21 23 V26" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="16" cy="28" r="1.4" fill="#243D32"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" fill="none">
+  <title>OLIVAR Tecnologia</title>
+  <rect width="320" height="96" rx="12" fill="#243D32"/>
+  <g transform="translate(14 8) scale(0.6667)">
+    <circle cx="60" cy="60" r="52" stroke="#C1A66B" stroke-width="2.5"/>
+    <path d="M56 78 V88 L46 96 H37" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M64 78 V88 L74 96 H83" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 78 V99" stroke="#C1A66B" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="37" cy="96" r="2.2" fill="#243D32" stroke="#C1A66B" stroke-width="1.6"/>
+    <circle cx="83" cy="96" r="2.2" fill="#243D32" stroke="#C1A66B" stroke-width="1.6"/>
+    <circle cx="60" cy="100" r="2.5" fill="#C1A66B"/>
+    <path d="M56 78 V52M60 78 V42M64 78 V52" stroke="#C1A66B" stroke-width="2" stroke-linecap="round"/>
+    <path d="M56 60 L44 48 V37 L38 31M56 52 L49 45 H36M64 60 L76 48 V37 L82 31M64 52 L71 45 H84M60 42 L51 33 V24M60 42 L69 33 V24M60 42 V20" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="38" cy="31" r="2.6" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+    <circle cx="35" cy="45" r="2.3" fill="#C1A66B"/>
+    <circle cx="82" cy="31" r="2.6" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+    <circle cx="85" cy="45" r="2.3" fill="#C1A66B"/>
+    <circle cx="51" cy="24" r="2.4" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+    <circle cx="69" cy="24" r="2.4" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+    <circle cx="60" cy="19" r="3" fill="#C1A66B"/>
+  </g>
+  <text x="108" y="50" fill="#EDE8DA" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="600" letter-spacing="4">OLIVAR</text>
+  <text x="110" y="69" fill="#C1A66B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="4.5">TECNOLOGIA</text>
+</svg>

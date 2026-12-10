@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" fill="none">
+  <title>Ilustração tecnológica da oliveira OLIVAR construída em circuitos eletrônicos</title>
+  <rect width="560" height="560" fill="#243D32"/>
+  <circle cx="280" cy="272" r="228" stroke="#C1A66B" stroke-width="1.2" stroke-opacity="0.28"/>
+  <circle cx="280" cy="272" r="204" stroke="#C1A66B" stroke-width="1" stroke-dasharray="6 8" stroke-opacity="0.35"/>
+  <circle cx="280" cy="272" r="174" stroke="#C1A66B" stroke-width="0.75" stroke-opacity="0.18"/>
+  <line x1="88" y1="396" x2="472" y2="396" stroke="#C1A66B" stroke-width="1" stroke-opacity="0.3"/>
+
+  <!-- Circuit Trunk -->
+  <path d="M266 396 V268 M275 396 V238 M285 396 V238 M294 396 V268" stroke="#C1A66B" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Circuit Roots -->
+  <path d="M266 396 V422 L236 452 H184 L168 468" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M275 396 V438 L254 459 V486" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 396 V498" stroke="#C1A66B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M285 396 V438 L306 459 V486" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M294 396 V422 L324 452 H376 L392 468" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 438 H206 L192 424" stroke="#C1A66B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
+  <path d="M310 438 H354 L368 424" stroke="#C1A66B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
+
+  <!-- Circuit Branches -->
+  <path d="M266 310 L216 260 H164 L142 238" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M266 280 L226 240 V192 L198 164" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M275 244 L240 209 V152 L222 134" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M275 238 L260 223 V132 L248 120" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 238 V102" stroke="#C1A66B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M285 238 L300 223 V132 L312 120" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M285 244 L320 209 V152 L338 134" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M294 280 L334 240 V192 L362 164" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M294 310 L344 260 H396 L418 238" stroke="#C1A66B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Terminal Nodes -->
+  <circle cx="142" cy="238" r="5" fill="#243D32" stroke="#C1A66B" stroke-width="2.2"/>
+  <circle cx="198" cy="164" r="5.5" fill="#243D32" stroke="#C1A66B" stroke-width="2.2"/>
+  <circle cx="222" cy="134" r="4.5" fill="#C1A66B"/>
+  <circle cx="248" cy="120" r="4.5" fill="#243D32" stroke="#C1A66B" stroke-width="2"/>
+  <circle cx="280" cy="100" r="6.5" fill="#C1A66B"/>
+  <circle cx="312" cy="120" r="4.5" fill="#243D32" stroke="#C1A66B" stroke-width="2"/>
+  <circle cx="338" cy="134" r="4.5" fill="#C1A66B"/>
+  <circle cx="362" cy="164" r="5.5" fill="#243D32" stroke="#C1A66B" stroke-width="2.2"/>
+  <circle cx="418" cy="238" r="5" fill="#243D32" stroke="#C1A66B" stroke-width="2.2"/>
+  <circle cx="168" cy="468" r="4.5" fill="#243D32" stroke="#C1A66B" stroke-width="2"/>
+  <circle cx="254" cy="486" r="4" fill="#C1A66B"/>
+  <circle cx="280" cy="498" r="5" fill="#C1A66B"/>
+  <circle cx="306" cy="486" r="4" fill="#C1A66B"/>
+  <circle cx="392" cy="468" r="4.5" fill="#243D32" stroke="#C1A66B" stroke-width="2"/>
+</svg>

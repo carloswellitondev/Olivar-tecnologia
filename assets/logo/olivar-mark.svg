@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <title>Monograma OLIVAR Tecnologia — Árvore Tecnológica</title>
+  <!-- Discreet circular O frame -->
+  <circle cx="60" cy="60" r="52" stroke="#C1A66B" stroke-width="2.5" stroke-opacity="0.9"/>
+  <circle cx="60" cy="60" r="45" stroke="#C1A66B" stroke-width="0.9" stroke-dasharray="4 4" stroke-opacity="0.45"/>
+
+  <!-- Circuit Roots -->
+  <path d="M56 78 V88 L46 96 H37" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 78 V88 L74 96 H83" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 78 V99" stroke="#C1A66B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M56 85 L42 85 L35 90" stroke="#C1A66B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
+  <path d="M64 85 L78 85 L85 90" stroke="#C1A66B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
+
+  <!-- Root Terminal Nodes -->
+  <circle cx="37" cy="96" r="2.2" fill="#243D32" stroke="#C1A66B" stroke-width="1.6"/>
+  <circle cx="83" cy="96" r="2.2" fill="#243D32" stroke="#C1A66B" stroke-width="1.6"/>
+  <circle cx="60" cy="100" r="2.5" fill="#C1A66B"/>
+  <circle cx="34" cy="90" r="1.8" fill="#C1A66B"/>
+  <circle cx="86" cy="90" r="1.8" fill="#C1A66B"/>
+
+  <!-- Circuit Trunk (parallel electronic bus lines) -->
+  <path d="M56 78 V52" stroke="#C1A66B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M60 78 V42" stroke="#C1A66B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M64 78 V52" stroke="#C1A66B" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Electronic Branches -->
+  <path d="M56 60 L44 48 V37 L38 31" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 52 L49 45 H36" stroke="#C1A66B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 60 L76 48 V37 L82 31" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 52 L71 45 H84" stroke="#C1A66B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 42 L51 33 V24" stroke="#C1A66B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 42 L69 33 V24" stroke="#C1A66B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 42 V20" stroke="#C1A66B" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Canopy Terminal Nodes -->
+  <circle cx="38" cy="31" r="2.6" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+  <circle cx="35" cy="45" r="2.3" fill="#C1A66B"/>
+  <circle cx="82" cy="31" r="2.6" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+  <circle cx="85" cy="45" r="2.3" fill="#C1A66B"/>
+  <circle cx="51" cy="24" r="2.4" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+  <circle cx="69" cy="24" r="2.4" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+  <circle cx="60" cy="19" r="3" fill="#C1A66B"/>
+
+  <!-- Central Node Hub -->
+  <circle cx="60" cy="64" r="3.5" fill="#243D32" stroke="#C1A66B" stroke-width="1.8"/>
+</svg>
